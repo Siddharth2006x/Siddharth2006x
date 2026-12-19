@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" width="960" height="210">
+<title>Siddharth P. — AI and Machine Learning Student</title>
+<defs><linearGradient id="bg"><stop stop-color="#08162a"/><stop offset="1" stop-color="#12395a"/></linearGradient></defs>
+<rect width="960" height="210" rx="16" fill="url(#bg)"/>
+<g fill="none" stroke="#62e4df" stroke-width="1.6"><path opacity="0.22" d="M510 205 C660 200 690 -95 960 24"/>
+<path opacity="0.24" d="M510 202 C660 190 690 -81 960 30"/>
+<path opacity="0.27" d="M510 199 C660 180 690 -67 960 36"/>
+<path opacity="0.30" d="M510 196 C660 170 690 -53 960 42"/>
+<path opacity="0.32" d="M510 193 C660 160 690 -39 960 48"/>
+<path opacity="0.34" d="M510 190 C660 150 690 -25 960 54"/>
+<path opacity="0.37" d="M510 187 C660 140 690 -11 960 60"/>
+<path opacity="0.40" d="M510 184 C660 130 690 3 960 66"/>
+<path opacity="0.42" d="M510 181 C660 120 690 17 960 72"/>
+<path opacity="0.45" d="M510 178 C660 110 690 31 960 78"/>
+<path opacity="0.47" d="M510 175 C660 100 690 45 960 84"/>
+<path opacity="0.49" d="M510 172 C660 90 690 59 960 90"/>
+<path opacity="0.52" d="M510 169 C660 80 690 73 960 96"/>
+<path opacity="0.55" d="M510 166 C660 70 690 87 960 102"/>
+<path opacity="0.57" d="M510 163 C660 60 690 101 960 108"/>
+<path opacity="0.59" d="M510 160 C660 50 690 115 960 114"/>
+<path opacity="0.62" d="M510 157 C660 40 690 129 960 120"/>
+<path opacity="0.65" d="M510 154 C660 30 690 143 960 126"/>
+<path opacity="0.67" d="M510 151 C660 20 690 157 960 132"/>
+<path opacity="0.70" d="M510 148 C660 10 690 171 960 138"/>
+<path opacity="0.72" d="M510 145 C660 0 690 185 960 144"/>
+<path opacity="0.74" d="M510 142 C660 -10 690 199 960 150"/>
+<path opacity="0.77" d="M510 139 C660 -20 690 213 960 156"/>
+<path opacity="0.80" d="M510 136 C660 -30 690 227 960 162"/>
+<path opacity="0.82" d="M510 133 C660 -40 690 241 960 168"/>
+<path opacity="0.84" d="M510 130 C660 -50 690 255 960 174"/>
+<path opacity="0.87" d="M510 127 C660 -60 690 269 960 180"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="48" y="97" font-size="60" font-weight="700" fill="white">Siddharth P.</text><text x="51" y="148" font-size="26" fill="#8de9e6">AI &amp; Machine Learning Student</text></g></svg>
