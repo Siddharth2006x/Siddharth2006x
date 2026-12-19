@@ -1,4 +1,4 @@
-![Siddharth P. — AI and Machine Learning Student](./banner.svg)
+![Siddharth P. — AI and Machine Learning Student](./banner.png)
 
 I’m interested in how people interact with images, from asking questions about a scan to browsing a photo collection. I explore that through computer vision, Python and web development.
 
