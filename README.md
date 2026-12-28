@@ -1,77 +1,75 @@
 
 <!-- ========================================================= -->
-<!-- J.A.R.V.I.S. | SIDDHARTH P. | GITHUB PROFILE -->
+<!-- SIDDHARTH P. | J.A.R.V.I.S. LIQUID GLASS PROFILE -->
 <!-- ========================================================= -->
 
 <div align="center">
+  <p align="center">
+  <img src="github-banner.png" width="100%" alt="Siddharth GitHub Banner"/>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,40:082f49,100:0891b2&text=SIDDHARTH%20P.&fontColor=E0F2FE&fontSize=52&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20SOFTWARE%20ENGINEERING&descAlignY=60&descSize=14&animation=fadeIn" alt="JARVIS Header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:050B18,50:0B1C32,100:123D5A&text=SIDDHARTH%20P.&fontSize=55&fontColor=EAF8FF&fontAlignY=42&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20SOFTWARE%20ENGINEERING&descSize=13&descAlignY=65&animation=fadeIn" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=J.A.R.V.I.S.+SYSTEM+ONLINE;Artificial+Intelligence+%26+Machine+Learning;Software+Developer+%7C+AI+Automation;Building+Intelligent+Systems;WELCOME+TO+MY+TECHNICAL+INTERFACE" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=SF+Mono&weight=400&size=16&duration=3000&pause=1000&color=8BDFFF&center=true&vCenter=true&width=650&lines=J.A.R.V.I.S.+%7C+PERSONAL+AI+INTERFACE;AI+%26+MACHINE+LEARNING+ENGINEER;SOFTWARE+DEVELOPER+%7C+AI+AUTOMATION;BUILDING+INTELLIGENT+FUTURE+SYSTEMS" alt="Animated introduction"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00D4FF?style=for-the-badge&logo=probot&logoColor=white"/>
-<img src="https://komarev.com/ghpvc/?username=Siddharth2006x&style=for-the-badge&color=075985&label=PROFILE+VISITS"/>
+<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-10283B?style=flat-square&labelColor=071421&color=164C68"/>
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-10283B?style=flat-square&labelColor=071421&color=164C68"/>
+<img src="https://komarev.com/ghpvc/?username=Siddharth2006x&style=flat-square&color=164C68&label=VISITORS"/>
 
 <br/><br/>
 
 <a href="https://siddharth2006x.github.io/">
-<img src="https://img.shields.io/badge/PORTFOLIO-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-Explore-10283B?style=for-the-badge&logo=googlechrome&logoColor=8BDFFF"/>
 </a>
-
 <a href="https://github.com/Siddharth2006x?tab=repositories">
-<img src="https://img.shields.io/badge/PROJECTS-0077B6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/PROJECTS-Explore-10283B?style=for-the-badge&logo=github&logoColor=8BDFFF"/>
 </a>
-
 <a href="https://www.linkedin.com/in/siddharth-p-14386a2a5">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-10283B?style=for-the-badge&logo=linkedin&logoColor=8BDFFF"/>
 </a>
 
 </div>
 
 ---
 
-<!-- SYSTEM PROFILE -->
+<div align="center">
 
-<h2 align="center">◈ SYSTEM PROFILE ◈</h2>
+### ◇ PERSONAL INTELLIGENCE SYSTEM
+
+<sub>WELCOME TO MY DIGITAL WORKSPACE</sub>
+
+</div>
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="60%" valign="middle">
 
 ### Hello, I'm Siddharth.
 
-I am a **B.E. Artificial Intelligence and Machine Learning student**, passionate about developing intelligent applications, software systems and automation technologies.
+An Artificial Intelligence and Machine Learning engineering student with an interest in intelligent software, automation and emerging technologies.
 
-My goal is to combine AI, software engineering and intelligent automation to build useful real-world solutions.
+I enjoy developing practical applications, exploring AI-powered solutions and transforming technical ideas into useful products.
 
-**SYSTEM INFORMATION**
+**My engineering interests**
 
-- 🎓 B.E. Artificial Intelligence & Machine Learning
-- 💻 Software Developer
-- 🧠 AI & Machine Learning Enthusiast
-- ⚙️ Intelligent Automation
-- 🤖 AI Agent Development
-- 🌐 Web Application Development
-
-**MISSION**
-
-Building intelligent systems that simplify tasks, improve productivity and connect technology with everyday life.
+- Artificial Intelligence & Machine Learning
+- Intelligent Automation & AI Agents
+- Software and Web Application Development
+- Computer Vision & Generative AI
+- Future-oriented technology and robotics
 
 </td>
-
 <td width="40%" align="center" valign="middle">
 
-<img src="./neural-lab.png" width="100%" alt="Neural holographic AI interface"/>
+<img src="./neural-lab.png" width="100%" alt="AI neural holographic artwork"/>
 
-<br/>
+**J.A.R.V.I.S. // NEURAL CORE**
 
-**J.A.R.V.I.S. NEURAL INTERFACE**
-
-<sub>Artificial Intelligence Research Division</sub>
+<sub>INTELLIGENCE • INNOVATION • ENGINEERING</sub>
 
 </td>
 </tr>
@@ -79,168 +77,220 @@ Building intelligent systems that simplify tasks, improve productivity and conne
 
 ---
 
-<!-- TECHNOLOGY -->
-
-<h2 align="center">◈ TECHNOLOGY ARSENAL ◈</h2>
-
 <div align="center">
 
-### PROGRAMMING LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts&theme=dark" />
-
-<br/><br/>
-
-### AI / ML & DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv,fastapi,react,nextjs,nodejs,html,css&theme=dark" />
-
-<br/><br/>
-
-### DATABASES & TOOLS
-
-<img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,vscode,arduino&theme=dark" />
+### ◇ ENGINEERING PROFILE
 
 </div>
 
+| SYSTEM INFORMATION | DETAILS |
+|:---|:---|
+| Name | Siddharth P. |
+| Education | B.E. Artificial Intelligence & Machine Learning |
+| Institution | KGiSL Institute of Technology |
+| Graduation | 2028 |
+| Primary Language | Python |
+| Development Focus | AI / ML & Software Development |
+| Current Interest | AI Agents & Intelligent Automation |
+
 ---
 
-<!-- PROJECTS -->
+<div align="center">
 
-<h2 align="center">◈ PROJECT DATABASE ◈</h2>
+### ◇ PROJECT DATABASE
 
-### 01. AI & MACHINE LEARNING
+<sub>SELECTED ENGINEERING PROJECTS</sub>
 
-<details open>
-<summary><b>AI Medical – Image Analysis Prototype</b></summary>
+</div>
 
-An educational AI application that allows users to upload medical images, review structured AI-generated reports and ask follow-up questions.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Technologies:**
+### 01 / AI MEDICAL
+
+<a href="https://github.com/Siddharth2006x/AI-Medical-New">
+
+<img src="./workflow.svg" width="100%" alt="AI Medical project workflow"/>
+
+</a>
+
+An educational medical image analysis prototype with structured reports and Gemini-powered conversational interaction.
 
 `React` `Express` `Gemini API` `FastAPI`
 
-[VIEW SOURCE CODE ↗](https://github.com/Siddharth2006x/AI-Medical-New)
+<a href="https://github.com/Siddharth2006x/AI-Medical-New">EXPLORE PROJECT ↗</a>
 
-</details>
+</td>
+<td width="50%" valign="top">
 
-### 02. MACHINE LEARNING PIPELINE
+### 02 / ML PIPELINE
 
-<details>
-<summary><b>Iris Classification Pipeline</b></summary>
+<img src="https://skillicons.dev/icons?i=python&theme=dark" width="55" alt="Python icon"/>
 
-A machine-learning experiment using Random Forest classification, model evaluation and experiment tracking.
+**Iris Classification Pipeline**
 
-**Technologies:**
+Machine learning experiment using the Iris dataset, Random Forest classification, model evaluation and experiment tracking.
 
 `Python` `Scikit-learn` `MLflow` `DVC`
 
-[VIEW SOURCE CODE ↗](https://github.com/Siddharth2006x/Ex_No_01)
+<a href="https://github.com/Siddharth2006x/Ex_No_01">EXPLORE PROJECT ↗</a>
 
-</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 03. WEB APPLICATION
+### 03 / WEB APPLICATION
 
-<details>
-<summary><b>Restaurant Ordering System</b></summary>
+<img src="https://skillicons.dev/icons?i=nextjs,ts&theme=dark" alt="Next.js and TypeScript"/>
 
-A restaurant ordering application with menu browsing, cart management, order tracking and kitchen dashboard.
+**Restaurant Ordering System**
 
-**Technologies:**
+A restaurant ordering prototype with customer menu browsing, cart management, order tracking and kitchen dashboard.
 
 `Next.js` `TypeScript` `Zustand`
 
-[VIEW SOURCE CODE ↗](https://github.com/Siddharth2006x/Hub-)
+<a href="https://github.com/Siddharth2006x/Hub-">EXPLORE PROJECT ↗</a>
 
-</details>
+</td>
+<td width="50%" valign="top">
 
-### 04. INTERACTIVE 3D APPLICATION
+### 04 / INTERACTIVE 3D
 
-<details>
-<summary><b>Virtual Lamp Ceremony</b></summary>
+<img src="https://skillicons.dev/icons?i=threejs,js&theme=dark" alt="Three.js and JavaScript"/>
 
-An interactive 3D lamp experience featuring virtual flame effects and animated interactions.
+**Virtual Lamp Ceremony**
 
-**Technologies:**
+Interactive 3D lamp experience featuring a virtual flame, custom visual effects and animated interactions.
 
 `Three.js` `JavaScript` `GSAP`
 
-[VIEW SOURCE CODE ↗](https://github.com/Siddharth2006x/Lamp-AI-ML-inauguration-function)
+<a href="https://github.com/Siddharth2006x/Lamp-AI-ML-inauguration-function">EXPLORE PROJECT ↗</a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>VIEW ADDITIONAL PROJECTS</b></summary>
+
+- [Personal Portfolio](https://github.com/Siddharth2006x/Siddharth2006x.github.io)
+- [Python Maze Game](https://github.com/Siddharth2006x/maze-game-python)
 
 </details>
 
-### 05. PYTHON GAME DEVELOPMENT
-
-**Maze Game**
-
-A Python-based maze game developed using Pygame.
-
-[VIEW SOURCE CODE ↗](https://github.com/Siddharth2006x/maze-game-python)
-
 ---
-
-<!-- GITHUB STATISTICS -->
-
-<h2 align="center">◈ GITHUB SYSTEM TELEMETRY ◈</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Siddharth2006x&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1&ring_color=38BDF8" />
+### ◇ TECHNICAL ARSENAL
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddharth2006x&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" />
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=Siddharth2006x&hide_border=true&background=020617&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=E0F2FE&sideNums=E0F2FE&dates=94A3B8" />
+<sub>LANGUAGES • FRAMEWORKS • DEVELOPMENT TOOLS</sub>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Siddharth2006x&bg_color=020617&color=BAE6FD&line=0EA5E9&point=38BDF8&area=true&hide_border=true" />
+**PROGRAMMING LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts&theme=dark" alt="Programming languages"/>
+
+<br/><br/>
+
+**AI / ML & WEB TECHNOLOGIES**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,fastapi&theme=dark" alt="Web technologies"/>
+
+<br/><br/>
+
+**DATABASES & DEVELOPMENT TOOLS**
+
+<img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,vscode,arduino&theme=dark" alt="Development tools"/>
 
 </div>
 
 ---
 
-<!-- CURRENT DEVELOPMENT -->
+<div align="center">
 
-<h2 align="center">◈ CURRENT DEVELOPMENT ◈</h2>
+### ◇ GITHUB ANALYTICS
 
-- Exploring Artificial Intelligence and Machine Learning.
-- Developing AI-powered applications.
-- Learning intelligent automation and AI agents.
-- Improving software engineering skills.
-- Experimenting with computer vision and generative AI.
+<sub>DEVELOPMENT ACTIVITY & REPOSITORY STATISTICS</sub>
+
+<br/><br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Siddharth2006x&show_icons=true&hide_border=true&bg_color=071421&title_color=8BDFFF&icon_color=56C8F2&text_color=D6EAF5&ring_color=56C8F2" alt="GitHub statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddharth2006x&layout=compact&hide_border=true&bg_color=071421&title_color=8BDFFF&text_color=D6EAF5" alt="Most used languages"/>
+
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Siddharth2006x&hide_border=true&background=071421&ring=56C8F2&fire=56C8F2&currStreakLabel=8BDFFF&sideLabels=D6EAF5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=91A9B9" alt="Contribution streak"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Siddharth2006x&bg_color=071421&color=D6EAF5&line=56C8F2&point=FFFFFF&area=true&area_color=123D5A&hide_border=true" alt="GitHub contribution activity"/>
+
+</div>
 
 ---
 
-<!-- CONNECT -->
+<div align="center">
 
-<h2 align="center">◈ ESTABLISH CONNECTION ◈</h2>
+### ◇ CURRENT DEVELOPMENT
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**EXPLORING**
+
+- AI and Machine Learning
+- Computer Vision
+- Generative AI
+- Intelligent AI Agents
+
+</td>
+<td width="50%" valign="top">
+
+**BUILDING**
+
+- AI-powered applications
+- Intelligent automation
+- Modern web applications
+- Personal AI assistant systems
+
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
+
+### ◇ ESTABLISH CONNECTION
+
+<sub>OPEN TO LEARNING, COLLABORATION & ENGINEERING OPPORTUNITIES</sub>
+
+<br/><br/>
 
 <a href="https://github.com/Siddharth2006x">
-<img src="https://img.shields.io/badge/GITHUB-020617?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/GITHUB-071421?style=for-the-badge&logo=github&logoColor=8BDFFF"/>
 </a>
-
 <a href="https://www.linkedin.com/in/siddharth-p-14386a2a5">
-<img src="https://img.shields.io/badge/LINKEDIN-020617?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/LINKEDIN-071421?style=for-the-badge&logo=linkedin&logoColor=8BDFFF"/>
 </a>
-
 <a href="https://siddharth2006x.github.io/">
-<img src="https://img.shields.io/badge/PORTFOLIO-020617?style=for-the-badge&logo=googlechrome&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-071421?style=for-the-badge&logo=googlechrome&logoColor=8BDFFF"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:082f49,100:020617&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:123D5A,50:0B1C32,100:050B18"/>
 
-### J.A.R.V.I.S. SYSTEM
+**J.A.R.V.I.S. // SYSTEM STANDBY**
 
-**ALL SYSTEMS OPERATIONAL**
-
-<sub>Designed & Engineered by Siddharth P.</sub>
+<sub>Designed & engineered by Siddharth P.</sub>
 
 </div>
-
-<!-- END OF TRANSMISSION -->
