@@ -8,8 +8,6 @@
   <img src="github-banner.png" width="100%" alt="Siddharth GitHub Banner"/>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:050B18,50:0B1C32,100:123D5A&text=SIDDHARTH%20P.&fontSize=55&fontColor=EAF8FF&fontAlignY=42&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20SOFTWARE%20ENGINEERING&descSize=13&descAlignY=65&animation=fadeIn" />
-
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=SF+Mono&weight=400&size=16&duration=3000&pause=1000&color=8BDFFF&center=true&vCenter=true&width=650&lines=J.A.R.V.I.S.+%7C+PERSONAL+AI+INTERFACE;AI+%26+MACHINE+LEARNING+ENGINEER;SOFTWARE+DEVELOPER+%7C+AI+AUTOMATION;BUILDING+INTELLIGENT+FUTURE+SYSTEMS" alt="Animated introduction"/>
